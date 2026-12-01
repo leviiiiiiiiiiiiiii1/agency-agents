@@ -128,3 +128,10 @@ Esta é uma ferramenta de registro e controle: não executa operações, não se
 ## Tecnologias
 
 React 19 + TypeScript + Vite · Recharts (gráficos interativos) · Lucide (ícones) · SheetJS (exportação Excel, carregado sob demanda) · CSS puro com variáveis para temas e cores personalizáveis.
+
+---
+
+## Levar o projeto para outro lugar
+
+- **`HANDOFF.md`** — contexto completo: arquitetura, modelo de dados, regras de negócio, mapa dos módulos, padrões de código, estado de verificação, roadmap e prompt pronto para outro agente.
+- **`trading-platform-handoff.zip`** — código-fonte + documentação, sem `node_modules`/`dist`. Basta extrair e rodar `npm install && npm run dev`.
